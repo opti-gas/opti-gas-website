@@ -1,0 +1,33 @@
+---
+// Large logo that appears at top of page and disappears on scroll
+---
+
+<div id="hero-logo" class="bg-white border-b border-gray-200 py-8 transition-all duration-300">
+  <div class="container mx-auto px-4 text-center">
+    <a href="/">
+      <img
+        alt="Opti Gas"
+        class="h-56 mx-auto mix-blend-multiply"
+        src="/images/opti-gas-logo.png"
+      />
+    </a>
+  </div>
+</div>
+
+<script>
+  // Hide logo on scroll
+  let lastScrollTop = 0;
+  const heroLogo = document.getElementById('hero-logo');
+
+  window.addEventListener('scroll', () => {
+    const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+
+    if (scrollTop > 50) {
+      heroLogo?.classList.add('hidden');
+    } else {
+      heroLogo?.classList.remove('hidden');
+    }
+
+    lastScrollTop = scrollTop;
+  });
+</script>

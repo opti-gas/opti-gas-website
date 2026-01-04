@@ -1,0 +1,14 @@
+{
+  "name": "opti-migrate",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "capture": "node capture.js"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.40.0"
+  },
+  "dependencies": {
+    "playwright": "^1.40.0"
+  }
+}

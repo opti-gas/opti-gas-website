@@ -1,0 +1,42 @@
+{
+  "timestamp": "2025-12-23T00:30:45.723Z",
+  "baseUrl": "https://opti-gas.co.uk",
+  "totalPages": 4,
+  "successfulPages": 4,
+  "failedPages": 0,
+  "totalUniqueImages": 5,
+  "results": [
+    {
+      "page": "/",
+      "url": "https://opti-gas.co.uk/",
+      "imageCount": 5,
+      "screenshotPath": "captured/screenshots/home.png",
+      "htmlPath": "captured/html/home.html",
+      "success": true
+    },
+    {
+      "page": "/about",
+      "url": "https://opti-gas.co.uk/about",
+      "imageCount": 5,
+      "screenshotPath": "captured/screenshots/about.png",
+      "htmlPath": "captured/html/about.html",
+      "success": true
+    },
+    {
+      "page": "/services",
+      "url": "https://opti-gas.co.uk/services",
+      "imageCount": 5,
+      "screenshotPath": "captured/screenshots/services.png",
+      "htmlPath": "captured/html/services.html",
+      "success": true
+    },
+    {
+      "page": "/contact",
+      "url": "https://opti-gas.co.uk/contact",
+      "imageCount": 5,
+      "screenshotPath": "captured/screenshots/contact.png",
+      "htmlPath": "captured/html/contact.html",
+      "success": true
+    }
+  ]
+}
